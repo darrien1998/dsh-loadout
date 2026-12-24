@@ -60,7 +60,7 @@ async function verifyToggle(ctx, bundledSkills) {
     } else {
       assert.notEqual(activePrompt, originalPrompt)
       assert.match(activePrompt, /Model: loadout-smoke\./)
-      for (const heading of ['Task execution:', 'Code changes:', 'Delivery:', 'Writing rules (Stop Slop):']) {
+      for (const heading of ['Task execution:', 'Unknown problems:', 'Code changes:', 'Delivery:', 'Writing rules (Stop Slop):']) {
         assert.ok(activePrompt.includes(heading), mode.id + ' missing ' + heading)
       }
     }

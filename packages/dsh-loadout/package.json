@@ -1,7 +1,7 @@
 {
   "name": "dsh-loadout",
-  "version": "0.3.0",
-  "description": "Toggle task-first prompts and six engineering skills in DeepSeek Harness.",
+  "version": "0.4.0",
+  "description": "Toggle task-first prompts and seven engineering skills in DeepSeek Harness.",
   "license": "MIT",
   "type": "module",
   "repository": {
@@ -35,6 +35,6 @@
     }
   },
   "engines": {
-    "dsh": "0.2.2-rc.3 || 0.2.2-rc.4"
+    "dsh": "0.2.2-rc.3 || 0.2.2-rc.4 || 0.3.0-rc.4"
   }
 }

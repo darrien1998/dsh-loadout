@@ -1,9 +1,10 @@
 // The shipped-content contract shared by the persona and skill lint suites.
 
-/** The six skills the Loadout preset ships, in catalog order. */
+/** The seven skills the Loadout bundle ships, in catalog order. */
 export const BUNDLED_SKILLS: readonly string[] = Object.freeze([
   'brainstorming',
   'grill-me',
+  'systematic-discovery',
   'systematic-debugging',
   'test-driven-development',
   'verification-before-completion',
@@ -37,13 +38,13 @@ export const ROLE_PLAY_TOKENS: readonly RegExp[] = Object.freeze([
 ])
 
 /** Standing persona text is paid on every request; keep it small. */
-export const PERSONA_MAX_CHARACTERS = 2_600
+export const PERSONA_MAX_CHARACTERS = 3_400
 
 /** DSH shows the model only name + description; the description carries the trigger. */
 export const SKILL_DESCRIPTION_MAX_CHARACTERS = 300
 
 /** A skill body is loaded on demand; short and dense beats long and persuasive. */
-export const SKILL_BODY_MAX_CHARACTERS = 3_000
+export const SKILL_BODY_MAX_CHARACTERS = 4_500
 
 /** One example is a safety net for a weak model; two start to dilute. */
 export const SKILL_MAX_EXAMPLES = 1

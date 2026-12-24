@@ -7,7 +7,7 @@ description: Use for bugs, failing tests or builds, and unexpected behavior. Rep
 
 ## Phase 1 - Root cause
 
-Read the full error, stack, lines, and exit code. Reproduce the symptom or gather missing evidence. Check recent changes to code, dependencies, config, and environment. Trace the bad value back to its source. When several components are involved, log inputs and outputs at each boundary and use one run to locate the fault.
+Read the full error, stack, lines, and exit code. Reproduce the symptom or gather missing evidence. Check recent changes to code, dependencies, config, and environment. Trace the bad value back to its source. When several components are involved, log inputs and outputs at each boundary and use one run to locate the fault. If nobody can say what correct behavior is, use the systematic-discovery skill to establish it first.
 
 ## Phase 2 - Pattern
 

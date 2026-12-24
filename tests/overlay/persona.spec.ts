@@ -44,8 +44,16 @@ describe('Loadout persona', () => {
     for (const name of BUNDLED_SKILLS) expect(prefix, name).toContain(name)
     expect(prefix).toContain('`skill` tool')
     const sections = suffix.split('\n\n').map(section => section.split('\n')[0])
-    expect(sections).toEqual(['Task execution:', 'Code changes:', 'Delivery:', 'Writing rules (Stop Slop):'])
+    expect(sections).toEqual(['Task execution:', 'Unknown problems:', 'Code changes:', 'Delivery:', 'Writing rules (Stop Slop):'])
     expect(suffix).toContain('todo_write')
+  })
+
+  it('keeps the unknown-problem rules active without loading a skill', async () => {
+    // A model that wrongly believes it knows the answer never opens the skill,
+    // so the rules that catch that moment must stand in the persona itself.
+    const { suffix } = await persona()
+    const section = suffix.split('\n\n').find(candidate => candidate.startsWith('Unknown problems:'))
+    for (const rule of ['preconditions', 'systematic-discovery', 'does not depend on your answer', 'smallest version', 'rule something out', 'proven, tested', 'conjecture']) expect(section, rule).toContain(rule)
   })
 
   it('keeps the Stop Slop core rules active without loading a skill', async () => {

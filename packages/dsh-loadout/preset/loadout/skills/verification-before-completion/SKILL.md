@@ -16,5 +16,6 @@ description: Use before claiming a result, committing, opening a PR, or handing 
 | Build passes | Relevant build exits successfully |
 | Bug fixed | Original symptom reproduced before the fix and retested after it |
 | Regression test works | Focused test failed for the defect and passed after the fix |
+| Answer or algorithm is correct | Proof, or comparison with an independent check over a stated range |
 | Performance improved | Baseline and result measured under equivalent conditions |
 | Requirements met | Each requested deliverable checked against the change and its normal entry point |

@@ -79,6 +79,14 @@ describe('Loadout bundled skills', () => {
     })
   }
 
+  it('ends every systematic-discovery layer with the result that closes it', () => {
+    // The layers only narrow the answer when each one hands something to the next.
+    const layers = parseSkill('systematic-discovery').body.split(/^## /m).filter(section => section.startsWith('Layer '))
+    expect(layers.map(section => section.split(' - ')[0])).toEqual(layers.map((_, index) => 'Layer ' + (index + 1)))
+    expect(layers.length).toBeGreaterThanOrEqual(5)
+    for (const layer of layers) expect(layer.match(/^Result: \S/gm), layer.split('\n')[0]).toHaveLength(1)
+  })
+
   it('ships exactly the bundled set the persona names', () => {
     expect(present).toEqual([...BUNDLED_SKILLS].sort())
   })
