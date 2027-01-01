@@ -4,11 +4,11 @@ Loadout adds task-focused prompts, the Stop Slop writing rules, and seven engine
 
 ## Install and switch
 
-Version 0.4.0 supports **DSH 0.2.2-rc.3, 0.2.2-rc.4, and 0.3.0-rc.4**, including the Windows Desktop runtimes on 0.2.2-rc.3 and 0.3.0-rc.4. Download the `dsh-loadout` artifact from a successful [CI run](https://github.com/darrien1998/dsh-loadout/actions/workflows/ci.yml) and extract the `.tgz`, or build it from this checkout.
+Version 0.4.1 supports **DSH 0.2.2-rc.3, 0.2.2-rc.4, 0.3.0-rc.4, and 0.4.0-rc.2**, including the Windows Desktop runtimes on 0.2.2-rc.3, 0.3.0-rc.4, and 0.4.0-rc.2. Download the `dsh-loadout` artifact from a successful [CI run](https://github.com/darrien1998/dsh-loadout/actions/workflows/ci.yml) and extract the `.tgz`, or build it from this checkout.
 
 ```powershell
 pnpm --filter dsh-loadout pack --pack-destination dist
-npx @deepseek-ai/dsh@0.2.2-rc.4 plugin --profile web add (Resolve-Path dist/dsh-loadout-0.4.0.tgz).Path
+npx @deepseek-ai/dsh@0.2.2-rc.4 plugin --profile web add (Resolve-Path dist/dsh-loadout-0.4.1.tgz).Path
 npx @deepseek-ai/dsh@0.2.2-rc.4 web
 ```
 
@@ -23,7 +23,7 @@ The overlay applies to **Standard**, **PTC**, **Cordis**, and custom modes with 
 
 ### Upgrade from the Loadout mode in 0.2.1
 
-Install the 0.4.0 tarball in the profile where you use Loadout, then start a chat in a native mode such as Standard. Existing sessions store their original mode ID. To resume a session saved under the retired `loadout` mode, restore 0.2.1 in that profile first. The update leaves saved chats, profile overrides, and legacy `.agent-presets/loadout` files on disk.
+Install the 0.4.1 tarball in the profile where you use Loadout, then start a chat in a native mode such as Standard. Existing sessions store their original mode ID. To resume a session saved under the retired `loadout` mode, restore 0.2.1 in that profile first. The update leaves saved chats, profile overrides, and legacy `.agent-presets/loadout` files on disk.
 
 ## Prompts and skills
 
