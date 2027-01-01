@@ -11,7 +11,7 @@ const manifest = JSON.parse(await readFile(resolve(packageDir, 'package.json'), 
 
 describe('dsh-loadout package', () => {
   it('ships the prompt overlay, patch, and notices for the supported DSH versions', () => {
-    expect(manifest.version).toBe('0.4.1')
+    expect(manifest.version).toBe('0.4.2')
     expect(manifest.dsh.bundle.patch).toBe('./cordis.patch.yml')
     expect(manifest.exports).toEqual({
       './cordis.patch.yml': './cordis.patch.yml',

@@ -38,7 +38,7 @@ export const ROLE_PLAY_TOKENS: readonly RegExp[] = Object.freeze([
 ])
 
 /** Standing persona text is paid on every request; keep it small. */
-export const PERSONA_MAX_CHARACTERS = 3_400
+export const PERSONA_MAX_CHARACTERS = 2_600
 
 /** DSH shows the model only name + description; the description carries the trigger. */
 export const SKILL_DESCRIPTION_MAX_CHARACTERS = 300

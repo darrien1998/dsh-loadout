@@ -43,6 +43,10 @@ describe('Loadout persona', () => {
     const { prefix, suffix } = await persona()
     for (const name of BUNDLED_SKILLS) expect(prefix, name).toContain(name)
     expect(prefix).toContain('`skill` tool')
+    const order = ['grill-me', 'systematic-discovery', 'brainstorming', 'systematic-debugging', 'test-driven-development', 'verification-before-completion', 'stop-slop']
+    const positions = order.map(name => prefix.indexOf(name))
+    expect(positions.every(position => position >= 0)).toBe(true)
+    expect([...positions].sort((a, b) => a - b)).toEqual(positions)
     const sections = suffix.split('\n\n').map(section => section.split('\n')[0])
     expect(sections).toEqual(['Task execution:', 'Unknown problems:', 'Code changes:', 'Delivery:', 'Writing rules (Stop Slop):'])
     expect(suffix).toContain('todo_write')
